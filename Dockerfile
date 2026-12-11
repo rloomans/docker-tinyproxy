@@ -2,7 +2,7 @@
 # Copyright (c) 2026 rloomans@users.noreply.github.com
 # This work is licensed under the terms of the MIT license. For a copy, see <https://opensource.org/licenses/MIT>.
 
-FROM alpine:3.24
+FROM alpine:3.25
 LABEL maintainer="rloomans@users.noreply.github.com"
 
 # See tinyproxy.conf for better explanation of these values.
